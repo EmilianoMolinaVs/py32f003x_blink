@@ -39,9 +39,13 @@ C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/
 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_thumb1_case_uqi.o)
                               ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_rcc.o (__gnu_thumb1_case_uqi)
 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_udivsi3.o)
-                              ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal.o (__aeabi_uidiv)
+                              ./build/src/main.o (__aeabi_uidiv)
 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_dvmd_tls.o)
                               C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_udivsi3.o) (__aeabi_idiv0)
+C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libc_nano.a(libc_a-memcpy-stub.o)
+                              ./build/src/main.o (memcpy)
+C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libc_nano.a(libc_a-strlen.o)
+                              ./build/src/main.o (strlen)
 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libnosys.a(close.o)
                               C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libc_nano.a(libc_a-closer.o) (_close)
 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libnosys.a(lseek.o)
@@ -329,8 +333,6 @@ Discarded input sections
                 0x00000000       0xec ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_rcc.o
  .text.HAL_RCC_GetHCLKFreq
                 0x00000000        0xc ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_rcc.o
- .text.HAL_RCC_GetPCLK1Freq
-                0x00000000       0x28 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_rcc.o
  .text.HAL_RCC_GetOscConfig
                 0x00000000       0x4c ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_rcc.o
  .text.HAL_RCC_GetClockConfig
@@ -346,10 +348,8 @@ Discarded input sections
  .bss           0x00000000        0x0 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_gpio.o
  .text.HAL_GPIO_DeInit
                 0x00000000       0xcc ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_gpio.o
- .text.HAL_GPIO_ReadPin
-                0x00000000        0xc ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_gpio.o
- .text.HAL_GPIO_WritePin
-                0x00000000        0xc ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_gpio.o
+ .text.HAL_GPIO_TogglePin
+                0x00000000        0xe ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_gpio.o
  .text.HAL_GPIO_LockPin
                 0x00000000       0x2e ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_gpio.o
  .text.HAL_GPIO_EXTI_Callback
@@ -379,14 +379,285 @@ Discarded input sections
                 0x00000000        0x2 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_cortex.o
  .text.HAL_SYSTICK_IRQHandler
                 0x00000000        0x8 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_cortex.o
+ .text          0x00000000        0x0 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_dma.o
+ .data          0x00000000        0x0 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_dma.o
+ .bss           0x00000000        0x0 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_dma.o
+ .text.HAL_DMA_Init
+                0x00000000       0x64 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_dma.o
+ .text.HAL_DMA_DeInit
+                0x00000000       0x54 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_dma.o
+ .text.HAL_DMA_Start
+                0x00000000       0x5c ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_dma.o
+ .text.HAL_DMA_Start_IT
+                0x00000000       0x78 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_dma.o
+ .text.HAL_DMA_Abort
+                0x00000000       0x3c ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_dma.o
+ .text.HAL_DMA_Abort_IT
+                0x00000000       0x60 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_dma.o
+ .text.HAL_DMA_PollForTransfer
+                0x00000000      0x118 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_dma.o
+ .text.HAL_DMA_IRQHandler
+                0x00000000       0xd0 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_dma.o
+ .text.HAL_DMA_RegisterCallback
+                0x00000000       0x42 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_dma.o
+ .text.HAL_DMA_UnRegisterCallback
+                0x00000000       0x50 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_dma.o
+ .text.HAL_DMA_ChannelMap
+                0x00000000       0x48 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_dma.o
+ .text.HAL_DMA_GetState
+                0x00000000        0x8 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_dma.o
+ .text.HAL_DMA_GetError
+                0x00000000        0x4 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_dma.o
+ .debug_info    0x00000000      0xaeb ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_dma.o
+ .debug_abbrev  0x00000000      0x2a0 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_dma.o
+ .debug_loc     0x00000000      0xa20 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_dma.o
+ .debug_aranges
+                0x00000000       0x80 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_dma.o
+ .debug_ranges  0x00000000       0xe0 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_dma.o
+ .debug_line    0x00000000      0xb59 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_dma.o
+ .debug_str     0x00000000      0x703 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_dma.o
+ .comment       0x00000000       0x46 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_dma.o
+ .debug_frame   0x00000000      0x178 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_dma.o
+ .ARM.attributes
+                0x00000000       0x2c ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_dma.o
+ .text          0x00000000        0x0 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .data          0x00000000        0x0 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .bss           0x00000000        0x0 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .text.UART_EndRxTransfer
+                0x00000000       0x20 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .text.HAL_HalfDuplex_Init
+                0x00000000       0x68 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .text.HAL_MultiProcessor_Init
+                0x00000000       0x88 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .text.HAL_UART_MspDeInit
+                0x00000000        0x2 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .text.HAL_UART_DeInit
+                0x00000000       0x38 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .text.HAL_UART_Receive
+                0x00000000       0xba ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .text.HAL_UART_Transmit_IT
+                0x00000000       0x42 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .text.HAL_UART_Receive_IT
+                0x00000000       0x52 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .text.HAL_UART_Transmit_DMA
+                0x00000000       0x74 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .text.HAL_UART_Receive_DMA
+                0x00000000       0xa8 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .text.HAL_UART_DMAPause
+                0x00000000       0x60 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .text.HAL_UART_DMAResume
+                0x00000000       0x62 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .text.HAL_UART_DMAStop
+                0x00000000       0x62 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .text.HAL_UART_Abort
+                0x00000000       0x90 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .text.HAL_UART_AbortTransmit
+                0x00000000       0x4c ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .text.HAL_UART_AbortReceive
+                0x00000000       0x5c ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .text.HAL_UART_TxCpltCallback
+                0x00000000        0x2 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .text.UART_DMATransmitCplt
+                0x00000000       0x30 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .text.HAL_UART_TxHalfCpltCallback
+                0x00000000        0x2 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .text.UART_DMATxHalfCplt
+                0x00000000        0xa ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .text.HAL_UART_RxCpltCallback
+                0x00000000        0x2 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .text.UART_DMAReceiveCplt
+                0x00000000       0x44 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .text.UART_Receive_IT.isra.0
+                0x00000000       0x6c ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .text.HAL_UART_RxHalfCpltCallback
+                0x00000000        0x2 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .text.UART_DMARxHalfCplt
+                0x00000000        0xa ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .text.HAL_UART_ErrorCallback
+                0x00000000        0x2 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .text.UART_DMAError
+                0x00000000       0x50 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .text.HAL_UART_IRQHandler
+                0x00000000      0x154 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .text.UART_DMAAbortOnError
+                0x00000000       0x10 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .text.HAL_UART_AbortCpltCallback
+                0x00000000        0x2 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .text.HAL_UART_Abort_IT
+                0x00000000       0xc4 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .text.UART_DMARxAbortCallback
+                0x00000000       0x2c ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .text.UART_DMATxAbortCallback
+                0x00000000       0x2c ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .text.HAL_UART_AbortTransmitCpltCallback
+                0x00000000        0x2 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .text.HAL_UART_AbortTransmit_IT
+                0x00000000       0x54 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .text.UART_DMATxOnlyAbortCallback
+                0x00000000       0x16 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .text.HAL_UART_AbortReceiveCpltCallback
+                0x00000000        0x2 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .text.HAL_UART_AbortReceive_IT
+                0x00000000       0x60 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .text.UART_DMARxOnlyAbortCallback
+                0x00000000       0x16 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .text.HAL_UART_SendBreak
+                0x00000000       0x2c ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .text.HAL_MultiProcessor_EnterMuteMode
+                0x00000000       0x2c ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .text.HAL_MultiProcessor_ExitMuteMode
+                0x00000000       0x2c ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .text.HAL_HalfDuplex_EnableTransmitter
+                0x00000000       0x30 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .text.HAL_HalfDuplex_EnableReceiver
+                0x00000000       0x30 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .text.HAL_UART_GetState
+                0x00000000        0xe ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .text.HAL_UART_GetError
+                0x00000000        0x4 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .text          0x00000000        0x0 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .data          0x00000000        0x0 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .bss           0x00000000        0x0 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.I2C_IsAcknowledgeFailed
+                0x00000000       0x30 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.I2C_WaitOnFlagUntilTimeout
+                0x00000000       0x6c ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.I2C_WaitOnMasterAddressFlagUntilTimeout
+                0x00000000       0x7c ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.I2C_WaitOnTXEFlagUntilTimeout
+                0x00000000       0x50 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.I2C_RequestMemoryWrite
+                0x00000000       0xb4 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.I2C_RequestMemoryRead
+                0x00000000       0xf4 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.I2C_WaitOnBTFFlagUntilTimeout
+                0x00000000       0x50 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.I2C_WaitOnRXNEFlagUntilTimeout
+                0x00000000       0x68 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.HAL_I2C_MspInit
+                0x00000000        0x2 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.HAL_I2C_Init
+                0x00000000      0x13c ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.HAL_I2C_MspDeInit
+                0x00000000        0x2 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.HAL_I2C_DeInit
+                0x00000000       0x34 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.HAL_I2C_Master_Transmit
+                0x00000000      0x180 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.HAL_I2C_Master_Receive
+                0x00000000      0x298 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.HAL_I2C_Slave_Transmit
+                0x00000000      0x138 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.HAL_I2C_Slave_Receive
+                0x00000000      0x18c ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.HAL_I2C_Master_Transmit_IT
+                0x00000000       0xc8 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.HAL_I2C_Master_Receive_IT
+                0x00000000       0xd4 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.HAL_I2C_Slave_Transmit_IT
+                0x00000000       0x7c ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.HAL_I2C_Slave_Receive_IT
+                0x00000000       0x7c ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.HAL_I2C_Master_Transmit_DMA
+                0x00000000      0x198 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.HAL_I2C_Master_Receive_DMA
+                0x00000000      0x14c ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.HAL_I2C_Slave_Transmit_DMA
+                0x00000000      0x108 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.HAL_I2C_Slave_Receive_DMA
+                0x00000000       0xd0 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.HAL_I2C_Mem_Write
+                0x00000000      0x128 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.HAL_I2C_Mem_Read
+                0x00000000      0x250 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.HAL_I2C_Mem_Write_IT
+                0x00000000       0xdc ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.HAL_I2C_Mem_Read_IT
+                0x00000000       0xec ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.HAL_I2C_Mem_Write_DMA
+                0x00000000      0x154 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.HAL_I2C_Mem_Read_DMA
+                0x00000000      0x1a0 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.HAL_I2C_IsDeviceReady
+                0x00000000      0x15c ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.HAL_I2C_Master_Seq_Transmit_IT
+                0x00000000       0xf0 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.HAL_I2C_Master_Seq_Transmit_DMA
+                0x00000000      0x1a0 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.HAL_I2C_Master_Seq_Receive_IT
+                0x00000000      0x12c ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.HAL_I2C_Master_Seq_Receive_DMA
+                0x00000000      0x200 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.HAL_I2C_Slave_Seq_Transmit_IT
+                0x00000000       0x88 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.HAL_I2C_Slave_Seq_Transmit_DMA
+                0x00000000      0x150 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.HAL_I2C_Slave_Seq_Receive_IT
+                0x00000000       0x88 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.HAL_I2C_Slave_Seq_Receive_DMA
+                0x00000000      0x150 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.HAL_I2C_EnableListen_IT
+                0x00000000       0x3a ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.HAL_I2C_DisableListen_IT
+                0x00000000       0x44 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.HAL_I2C_MasterTxCpltCallback
+                0x00000000        0x2 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.HAL_I2C_MasterRxCpltCallback
+                0x00000000        0x2 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.HAL_I2C_SlaveTxCpltCallback
+                0x00000000        0x2 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.HAL_I2C_SlaveRxCpltCallback
+                0x00000000        0x2 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.HAL_I2C_AddrCallback
+                0x00000000        0x2 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.HAL_I2C_ListenCpltCallback
+                0x00000000        0x2 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.HAL_I2C_MemTxCpltCallback
+                0x00000000        0x2 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.HAL_I2C_MemRxCpltCallback
+                0x00000000        0x2 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.HAL_I2C_ErrorCallback
+                0x00000000        0x2 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.I2C_DMAError
+                0x00000000       0x38 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.I2C_DMAXferCplt
+                0x00000000      0x11c ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.HAL_I2C_AbortCpltCallback
+                0x00000000        0x2 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.I2C_DMAAbort
+                0x00000000       0x80 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.I2C_ITError
+                0x00000000      0x144 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.HAL_I2C_Master_Abort_IT
+                0x00000000       0x58 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.HAL_I2C_EV_IRQHandler
+                0x00000000      0x830 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.HAL_I2C_ER_IRQHandler
+                0x00000000      0x150 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.HAL_I2C_GetState
+                0x00000000        0x8 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.HAL_I2C_GetMode
+                0x00000000        0x8 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .text.HAL_I2C_GetError
+                0x00000000        0x4 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .debug_info    0x00000000     0x3a83 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .debug_abbrev  0x00000000      0x440 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .debug_loc     0x00000000     0x3fea ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .debug_aranges
+                0x00000000      0x200 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .debug_ranges  0x00000000      0x598 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .debug_line    0x00000000     0x4c8b ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .debug_str     0x00000000      0xf73 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .comment       0x00000000       0x46 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .debug_frame   0x00000000      0x6a4 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
+ .ARM.attributes
+                0x00000000       0x2c ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
  .text          0x00000000        0x0 ./build/Libraries/CMSIS/Device/PY32F0xx/Source/system_py32f0xx.o
  .data          0x00000000        0x0 ./build/Libraries/CMSIS/Device/PY32F0xx/Source/system_py32f0xx.o
  .bss           0x00000000        0x0 ./build/Libraries/CMSIS/Device/PY32F0xx/Source/system_py32f0xx.o
  .text.SystemCoreClockUpdate
                 0x00000000       0x5c ./build/Libraries/CMSIS/Device/PY32F0xx/Source/system_py32f0xx.o
  .rodata.HSIFreqTable
-                0x00000000       0x20 ./build/Libraries/CMSIS/Device/PY32F0xx/Source/system_py32f0xx.o
- .rodata.APBPrescTable
                 0x00000000       0x20 ./build/Libraries/CMSIS/Device/PY32F0xx/Source/system_py32f0xx.o
  .text          0x00000000       0x14 ./build/Libraries/CMSIS/Device/PY32F0xx/Source/gcc/startup_py32f003.o
  .data          0x00000000        0x0 ./build/Libraries/CMSIS/Device/PY32F0xx/Source/gcc/startup_py32f003.o
@@ -402,6 +673,11 @@ Discarded input sections
  .bss           0x00000000        0x0 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_udivsi3.o)
  .data          0x00000000        0x0 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_dvmd_tls.o)
  .bss           0x00000000        0x0 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_dvmd_tls.o)
+ .text          0x00000000        0x0 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libc_nano.a(libc_a-memcpy-stub.o)
+ .data          0x00000000        0x0 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libc_nano.a(libc_a-memcpy-stub.o)
+ .bss           0x00000000        0x0 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libc_nano.a(libc_a-memcpy-stub.o)
+ .data          0x00000000        0x0 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libc_nano.a(libc_a-strlen.o)
+ .bss           0x00000000        0x0 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libc_nano.a(libc_a-strlen.o)
  .text          0x00000000        0x0 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libnosys.a(close.o)
  .data          0x00000000        0x0 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libnosys.a(close.o)
  .bss           0x00000000        0x0 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libnosys.a(close.o)
@@ -483,6 +759,9 @@ LOAD ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal.o
 LOAD ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_rcc.o
 LOAD ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_gpio.o
 LOAD ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_cortex.o
+LOAD ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_dma.o
+LOAD ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+LOAD ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_i2c.o
 LOAD ./build/Libraries/CMSIS/Device/PY32F0xx/Source/system_py32f0xx.o
 LOAD ./build/Libraries/CMSIS/Device/PY32F0xx/Source/gcc/startup_py32f003.o
 START GROUP
@@ -516,7 +795,7 @@ LOAD C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib
                 0x08000000                g_pfnVectors
                 0x080000c0                        . = ALIGN (0x4)
 
-.text           0x080000c0      0x9c0
+.text           0x080000c0      0xfb4
                 0x080000c0                        . = ALIGN (0x4)
  *(.text)
  .text          0x080000c0      0x114 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_udivsi3.o)
@@ -526,174 +805,219 @@ LOAD C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib
  .text          0x080001d4        0x4 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_dvmd_tls.o)
                 0x080001d4                __aeabi_idiv0
                 0x080001d4                __aeabi_ldiv0
+ .text          0x080001d8        0xe C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libc_nano.a(libc_a-strlen.o)
+                0x080001d8                strlen
  *(.text*)
+ *fill*         0x080001e6        0x2 
  .text.deregister_tm_clones
-                0x080001d8       0x20 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp/crtbegin.o
+                0x080001e8       0x20 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp/crtbegin.o
  .text.register_tm_clones
-                0x080001f8       0x28 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp/crtbegin.o
+                0x08000208       0x28 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp/crtbegin.o
  .text.__do_global_dtors_aux
-                0x08000220       0x2c C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp/crtbegin.o
+                0x08000230       0x2c C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp/crtbegin.o
  .text.frame_dummy
-                0x0800024c       0x24 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp/crtbegin.o
- .text.memset   0x08000270       0x10 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libc_nano.a(libc_a-memset.o)
-                0x08000270                memset
+                0x0800025c       0x24 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp/crtbegin.o
+ .text.memset   0x08000280       0x10 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libc_nano.a(libc_a-memset.o)
+                0x08000280                memset
  .text.__libc_init_array
-                0x08000280       0x48 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libc_nano.a(libc_a-init.o)
-                0x08000280                __libc_init_array
+                0x08000290       0x48 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libc_nano.a(libc_a-init.o)
+                0x08000290                __libc_init_array
+ .text.I2C_Delay
+                0x080002d8       0x18 ./build/src/main.o
+ .text.UART_Print
+                0x080002f0       0x1c ./build/src/main.o
+ .text.I2C_Scan
+                0x0800030c      0x220 ./build/src/main.o
+                0x0800030c                I2C_Scan
+ .text.SoftI2C_Init
+                0x0800052c       0x58 ./build/src/main.o
+                0x0800052c                SoftI2C_Init
+ .text.MX_UART1_Init
+                0x08000584       0x74 ./build/src/main.o
+                0x08000584                MX_UART1_Init
  .text.APP_SystemClockConfig
-                0x080002c8       0x50 ./build/src/main.o
-                0x080002c8                APP_SystemClockConfig
+                0x080005f8       0x50 ./build/src/main.o
+                0x080005f8                APP_SystemClockConfig
  .text.startup.main
-                0x08000318       0x50 ./build/src/main.o
-                0x08000318                main
+                0x08000648       0x40 ./build/src/main.o
+                0x08000648                main
  .text.SysTick_Handler
-                0x08000368        0x8 ./build/src/main.o
-                0x08000368                SysTick_Handler
+                0x08000688        0x8 ./build/src/main.o
+                0x08000688                SysTick_Handler
  .text.HAL_MspInit
-                0x08000370        0x2 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal.o
-                0x08000370                HAL_MspInit
- *fill*         0x08000372        0x2 
+                0x08000690        0x2 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal.o
+                0x08000690                HAL_MspInit
+ *fill*         0x08000692        0x2 
  .text.HAL_InitTick
-                0x08000374       0x50 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal.o
-                0x08000374                HAL_InitTick
+                0x08000694       0x50 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal.o
+                0x08000694                HAL_InitTick
  .text.HAL_Init
-                0x080003c4       0x18 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal.o
-                0x080003c4                HAL_Init
+                0x080006e4       0x18 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal.o
+                0x080006e4                HAL_Init
  .text.HAL_IncTick
-                0x080003dc       0x18 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal.o
-                0x080003dc                HAL_IncTick
+                0x080006fc       0x18 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal.o
+                0x080006fc                HAL_IncTick
  .text.HAL_GetTick
-                0x080003f4        0xc ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal.o
-                0x080003f4                HAL_GetTick
+                0x08000714        0xc ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal.o
+                0x08000714                HAL_GetTick
  .text.HAL_Delay
-                0x08000400       0x24 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal.o
-                0x08000400                HAL_Delay
+                0x08000720       0x24 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal.o
+                0x08000720                HAL_Delay
  .text.HAL_RCC_GetSysClockFreq
-                0x08000424       0x64 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_rcc.o
-                0x08000424                HAL_RCC_GetSysClockFreq
+                0x08000744       0x64 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_rcc.o
+                0x08000744                HAL_RCC_GetSysClockFreq
  .text.HAL_RCC_OscConfig
-                0x08000488      0x234 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_rcc.o
-                0x08000488                HAL_RCC_OscConfig
+                0x080007a8      0x234 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_rcc.o
+                0x080007a8                HAL_RCC_OscConfig
  .text.HAL_RCC_ClockConfig
-                0x080006bc      0x140 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_rcc.o
-                0x080006bc                HAL_RCC_ClockConfig
+                0x080009dc      0x140 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_rcc.o
+                0x080009dc                HAL_RCC_ClockConfig
+ .text.HAL_RCC_GetPCLK1Freq
+                0x08000b1c       0x28 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_rcc.o
+                0x08000b1c                HAL_RCC_GetPCLK1Freq
  .text.HAL_GPIO_Init
-                0x080007fc      0x138 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_gpio.o
-                0x080007fc                HAL_GPIO_Init
- .text.HAL_GPIO_TogglePin
-                0x08000934        0xe ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_gpio.o
-                0x08000934                HAL_GPIO_TogglePin
- *fill*         0x08000942        0x2 
+                0x08000b44      0x138 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_gpio.o
+                0x08000b44                HAL_GPIO_Init
+ .text.HAL_GPIO_ReadPin
+                0x08000c7c        0xc ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_gpio.o
+                0x08000c7c                HAL_GPIO_ReadPin
+ .text.HAL_GPIO_WritePin
+                0x08000c88        0xc ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_gpio.o
+                0x08000c88                HAL_GPIO_WritePin
  .text.HAL_NVIC_SetPriority
-                0x08000944       0x54 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_cortex.o
-                0x08000944                HAL_NVIC_SetPriority
+                0x08000c94       0x54 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_cortex.o
+                0x08000c94                HAL_NVIC_SetPriority
  .text.HAL_SYSTICK_Config
-                0x08000998       0x34 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_cortex.o
-                0x08000998                HAL_SYSTICK_Config
+                0x08000ce8       0x34 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_cortex.o
+                0x08000ce8                HAL_SYSTICK_Config
+ .text.UART_SetConfig
+                0x08000d1c       0xd0 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .text.UART_WaitOnFlagUntilTimeout.constprop.0
+                0x08000dec       0x58 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .text.HAL_UART_MspInit
+                0x08000e44        0x2 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+                0x08000e44                HAL_UART_MspInit
+ *fill*         0x08000e46        0x2 
+ .text.HAL_UART_Init
+                0x08000e48       0x9c ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+                0x08000e48                HAL_UART_Init
+ .text.HAL_UART_Transmit
+                0x08000ee4       0xca ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+                0x08000ee4                HAL_UART_Transmit
+ *fill*         0x08000fae        0x2 
  .text.SystemInit
-                0x080009cc       0x48 ./build/Libraries/CMSIS/Device/PY32F0xx/Source/system_py32f0xx.o
-                0x080009cc                SystemInit
+                0x08000fb0       0x48 ./build/Libraries/CMSIS/Device/PY32F0xx/Source/system_py32f0xx.o
+                0x08000fb0                SystemInit
  .text.Reset_Handler
-                0x08000a14       0x50 ./build/Libraries/CMSIS/Device/PY32F0xx/Source/gcc/startup_py32f003.o
-                0x08000a14                Reset_Handler
+                0x08000ff8       0x50 ./build/Libraries/CMSIS/Device/PY32F0xx/Source/gcc/startup_py32f003.o
+                0x08000ff8                Reset_Handler
  .text.Default_Handler
-                0x08000a64        0x2 ./build/Libraries/CMSIS/Device/PY32F0xx/Source/gcc/startup_py32f003.o
-                0x08000a64                TIM1_CC_IRQHandler
-                0x08000a64                HardFault_Handler
-                0x08000a64                PVD_IRQHandler
-                0x08000a64                PendSV_Handler
-                0x08000a64                NMI_Handler
-                0x08000a64                I2C1_IRQHandler
-                0x08000a64                SPI1_IRQHandler
-                0x08000a64                EXTI2_3_IRQHandler
-                0x08000a64                TIM17_IRQHandler
-                0x08000a64                RTC_IRQHandler
-                0x08000a64                TIM16_IRQHandler
-                0x08000a64                TIM3_IRQHandler
-                0x08000a64                EXTI4_15_IRQHandler
-                0x08000a64                RCC_IRQHandler
-                0x08000a64                DMA1_Channel1_IRQHandler
-                0x08000a64                Default_Handler
-                0x08000a64                TIM14_IRQHandler
-                0x08000a64                EXTI0_1_IRQHandler
-                0x08000a64                SVC_Handler
-                0x08000a64                WWDG_IRQHandler
-                0x08000a64                DMA1_Channel2_3_IRQHandler
-                0x08000a64                ADC_COMP_IRQHandler
-                0x08000a64                USART2_IRQHandler
-                0x08000a64                FLASH_IRQHandler
-                0x08000a64                USART1_IRQHandler
-                0x08000a64                TIM1_BRK_UP_TRG_COM_IRQHandler
-                0x08000a64                LPTIM1_IRQHandler
+                0x08001048        0x2 ./build/Libraries/CMSIS/Device/PY32F0xx/Source/gcc/startup_py32f003.o
+                0x08001048                TIM1_CC_IRQHandler
+                0x08001048                HardFault_Handler
+                0x08001048                PVD_IRQHandler
+                0x08001048                PendSV_Handler
+                0x08001048                NMI_Handler
+                0x08001048                I2C1_IRQHandler
+                0x08001048                SPI1_IRQHandler
+                0x08001048                EXTI2_3_IRQHandler
+                0x08001048                TIM17_IRQHandler
+                0x08001048                RTC_IRQHandler
+                0x08001048                TIM16_IRQHandler
+                0x08001048                TIM3_IRQHandler
+                0x08001048                EXTI4_15_IRQHandler
+                0x08001048                RCC_IRQHandler
+                0x08001048                DMA1_Channel1_IRQHandler
+                0x08001048                Default_Handler
+                0x08001048                TIM14_IRQHandler
+                0x08001048                EXTI0_1_IRQHandler
+                0x08001048                SVC_Handler
+                0x08001048                WWDG_IRQHandler
+                0x08001048                DMA1_Channel2_3_IRQHandler
+                0x08001048                ADC_COMP_IRQHandler
+                0x08001048                USART2_IRQHandler
+                0x08001048                FLASH_IRQHandler
+                0x08001048                USART1_IRQHandler
+                0x08001048                TIM1_BRK_UP_TRG_COM_IRQHandler
+                0x08001048                LPTIM1_IRQHandler
+ .text.memcpy   0x0800104a       0x12 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libc_nano.a(libc_a-memcpy-stub.o)
+                0x0800104a                memcpy
  *(.glue_7)
- .glue_7        0x08000a66        0x0 linker stubs
+ .glue_7        0x0800105c        0x0 linker stubs
  *(.glue_7t)
- .glue_7t       0x08000a66        0x0 linker stubs
+ .glue_7t       0x0800105c        0x0 linker stubs
  *(.eh_frame)
- *fill*         0x08000a66        0x2 
- .eh_frame      0x08000a68        0x0 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp/crtbegin.o
+ .eh_frame      0x0800105c        0x0 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp/crtbegin.o
  *(.init)
- .init          0x08000a68        0x4 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp/crti.o
-                0x08000a68                _init
- .init          0x08000a6c        0x8 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp/crtn.o
+ .init          0x0800105c        0x4 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp/crti.o
+                0x0800105c                _init
+ .init          0x08001060        0x8 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp/crtn.o
  *(.fini)
- .fini          0x08000a74        0x4 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp/crti.o
-                0x08000a74                _fini
- .fini          0x08000a78        0x8 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp/crtn.o
-                0x08000a80                        . = ALIGN (0x4)
-                0x08000a80                        _etext = .
+ .fini          0x08001068        0x4 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp/crti.o
+                0x08001068                _fini
+ .fini          0x0800106c        0x8 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp/crtn.o
+                0x08001074                        . = ALIGN (0x4)
+                0x08001074                        _etext = .
 
-.vfp11_veneer   0x08000a80        0x0
- .vfp11_veneer  0x08000a80        0x0 linker stubs
+.vfp11_veneer   0x08001074        0x0
+ .vfp11_veneer  0x08001074        0x0 linker stubs
 
-.v4_bx          0x08000a80        0x0
- .v4_bx         0x08000a80        0x0 linker stubs
+.v4_bx          0x08001074        0x0
+ .v4_bx         0x08001074        0x0 linker stubs
 
-.iplt           0x08000a80        0x0
- .iplt          0x08000a80        0x0 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp/crtbegin.o
+.iplt           0x08001074        0x0
+ .iplt          0x08001074        0x0 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp/crtbegin.o
 
-.rodata         0x08000a80       0x54
-                0x08000a80                        . = ALIGN (0x4)
+.rodata         0x08001074      0x1cc
+                0x08001074                        . = ALIGN (0x4)
  *(.rodata)
- .rodata        0x08000a80       0x14 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_rcc.o
+ .rodata        0x08001074       0x14 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_rcc.o
  *(.rodata*)
+ .rodata.I2C_Scan.str1.1
+                0x08001088      0x158 ./build/src/main.o
+                                 0xef (size before relaxing)
+ .rodata.main.str1.1
+                0x080011e0       0x6c ./build/src/main.o
+ .rodata.APBPrescTable
+                0x080011e0       0x20 ./build/Libraries/CMSIS/Device/PY32F0xx/Source/system_py32f0xx.o
+                0x080011e0                APBPrescTable
  .rodata.AHBPrescTable
-                0x08000a94       0x40 ./build/Libraries/CMSIS/Device/PY32F0xx/Source/system_py32f0xx.o
-                0x08000a94                AHBPrescTable
-                0x08000ad4                        . = ALIGN (0x4)
+                0x08001200       0x40 ./build/Libraries/CMSIS/Device/PY32F0xx/Source/system_py32f0xx.o
+                0x08001200                AHBPrescTable
+                0x0800124c                        . = ALIGN (0x4)
 
-.rel.dyn        0x08000ad4        0x0
- .rel.iplt      0x08000ad4        0x0 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp/crtbegin.o
+.rel.dyn        0x08001240        0x0
+ .rel.iplt      0x08001240        0x0 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp/crtbegin.o
 
 .ARM.extab
  *(.ARM.extab* .gnu.linkonce.armextab.*)
 
-.ARM            0x08000ad4        0x0
-                0x08000ad4                        __exidx_start = .
+.ARM            0x08001240        0x0
+                0x08001240                        __exidx_start = .
  *(.ARM.exidx*)
-                0x08000ad4                        __exidx_end = .
+                0x08001240                        __exidx_end = .
 
-.preinit_array  0x08000ad4        0x0
-                0x08000ad4                        PROVIDE (__preinit_array_start = .)
+.preinit_array  0x08001240        0x0
+                0x08001240                        PROVIDE (__preinit_array_start = .)
  *(.preinit_array*)
-                0x08000ad4                        PROVIDE (__preinit_array_end = .)
+                0x08001240                        PROVIDE (__preinit_array_end = .)
 
-.init_array     0x08000ad4        0x4
-                0x08000ad4                        PROVIDE (__init_array_start = .)
+.init_array     0x08001240        0x4
+                0x08001240                        PROVIDE (__init_array_start = .)
  *(SORT_BY_NAME(.init_array.*))
  *(.init_array*)
- .init_array    0x08000ad4        0x4 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp/crtbegin.o
-                0x08000ad8                        PROVIDE (__init_array_end = .)
+ .init_array    0x08001240        0x4 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp/crtbegin.o
+                0x08001244                        PROVIDE (__init_array_end = .)
 
-.fini_array     0x08000ad8        0x4
+.fini_array     0x08001244        0x4
                 [!provide]                        PROVIDE (__fini_array_start = .)
  *(SORT_BY_NAME(.fini_array.*))
  *(.fini_array*)
- .fini_array    0x08000ad8        0x4 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp/crtbegin.o
+ .fini_array    0x08001244        0x4 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp/crtbegin.o
                 [!provide]                        PROVIDE (__fini_array_end = .)
-                0x08000adc                        _sidata = LOADADDR (.data)
+                0x08001248                        _sidata = LOADADDR (.data)
 
-.data           0x200000c0        0xc load address 0x08000adc
+.data           0x200000c0        0xc load address 0x08001248
                 0x200000c0                        . = ALIGN (0x4)
                 0x200000c0                        _sdata = .
  *(.data)
@@ -711,17 +1035,17 @@ LOAD C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib
                 0x200000cc                        _edata = .
 
 .tm_clone_table
-                0x200000cc        0x0 load address 0x08000ae8
+                0x200000cc        0x0 load address 0x08001254
  .tm_clone_table
                 0x200000cc        0x0 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp/crtbegin.o
  .tm_clone_table
                 0x200000cc        0x0 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp/crtend.o
 
-.igot.plt       0x200000cc        0x0 load address 0x08000ae8
+.igot.plt       0x200000cc        0x0 load address 0x08001254
  .igot.plt      0x200000cc        0x0 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp/crtbegin.o
                 0x200000cc                        . = ALIGN (0x4)
 
-.bss            0x200000cc       0x20 load address 0x08000ae8
+.bss            0x200000cc       0x6c load address 0x08001254
                 0x200000cc                        _sbss = .
                 0x200000cc                        __bss_start__ = _sbss
  *(.bss)
@@ -730,24 +1054,25 @@ LOAD C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib
                 0x200000cc        0x1 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp/crtbegin.o
  *fill*         0x200000cd        0x3 
  .bss.object.0  0x200000d0       0x18 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp/crtbegin.o
- .bss.uwTick    0x200000e8        0x4 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal.o
-                0x200000e8                uwTick
+ .bss.huart1    0x200000e8       0x4c ./build/src/main.o
+                0x200000e8                huart1
+ .bss.uwTick    0x20000134        0x4 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal.o
+                0x20000134                uwTick
  *(COMMON)
-                0x200000ec                        . = ALIGN (0x4)
-                0x200000ec                        _ebss = .
-                0x200000ec                        __bss_end__ = _ebss
+                0x20000138                        . = ALIGN (0x4)
+                0x20000138                        _ebss = .
+                0x20000138                        __bss_end__ = _ebss
 
 ._user_heap_stack
-                0x200000ec      0x404 load address 0x08000ae8
-                0x200000f0                        . = ALIGN (0x8)
- *fill*         0x200000ec        0x4 
-                0x200000f0                        PROVIDE (end = .)
+                0x20000138      0x400 load address 0x08001254
+                0x20000138                        . = ALIGN (0x8)
+                0x20000138                        PROVIDE (end = .)
                 [!provide]                        PROVIDE (_end = .)
-                0x200002f0                        . = (. + _Min_Heap_Size)
- *fill*         0x200000f0      0x200 
-                0x200004f0                        . = (. + _Min_Stack_Size)
- *fill*         0x200002f0      0x200 
-                0x200004f0                        . = ALIGN (0x8)
+                0x20000338                        . = (. + _Min_Heap_Size)
+ *fill*         0x20000138      0x200 
+                0x20000538                        . = (. + _Min_Stack_Size)
+ *fill*         0x20000338      0x200 
+                0x20000538                        . = ALIGN (0x8)
 
 /DISCARD/
  libc.a(*)
@@ -776,95 +1101,119 @@ LOAD C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib
  .ARM.attributes
                 0x00000152       0x2c ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_cortex.o
  .ARM.attributes
-                0x0000017e       0x2c ./build/Libraries/CMSIS/Device/PY32F0xx/Source/system_py32f0xx.o
+                0x0000017e       0x2c ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
  .ARM.attributes
-                0x000001aa       0x22 ./build/Libraries/CMSIS/Device/PY32F0xx/Source/gcc/startup_py32f003.o
+                0x000001aa       0x2c ./build/Libraries/CMSIS/Device/PY32F0xx/Source/system_py32f0xx.o
  .ARM.attributes
-                0x000001cc       0x1e C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_udivsi3.o)
+                0x000001d6       0x22 ./build/Libraries/CMSIS/Device/PY32F0xx/Source/gcc/startup_py32f003.o
  .ARM.attributes
-                0x000001ea       0x1e C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_dvmd_tls.o)
+                0x000001f8       0x1e C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_udivsi3.o)
  .ARM.attributes
-                0x00000208       0x2c C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp/crtend.o
+                0x00000216       0x1e C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_dvmd_tls.o)
  .ARM.attributes
-                0x00000234       0x1e C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp/crtn.o
+                0x00000234       0x2c C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libc_nano.a(libc_a-memcpy-stub.o)
+ .ARM.attributes
+                0x00000260       0x1c C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libc_nano.a(libc_a-strlen.o)
+ .ARM.attributes
+                0x0000027c       0x2c C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp/crtend.o
+ .ARM.attributes
+                0x000002a8       0x1e C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp/crtn.o
 OUTPUT(build/firmware.elf elf32-littlearm)
 LOAD linker stubs
 LOAD C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libc.a
 LOAD C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libm.a
 LOAD C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a
 
-.debug_frame    0x00000000      0x57c
+.debug_frame    0x00000000      0xaec
  .debug_frame   0x00000000       0x20 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libc_nano.a(libc_a-memset.o)
  .debug_frame   0x00000020       0x2c C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libc_nano.a(libc_a-init.o)
- .debug_frame   0x0000004c       0x64 ./build/src/main.o
- .debug_frame   0x000000b0      0x1a4 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal.o
- .debug_frame   0x00000254      0x12c ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_rcc.o
- .debug_frame   0x00000380       0xbc ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_gpio.o
- .debug_frame   0x0000043c       0xe0 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_cortex.o
- .debug_frame   0x0000051c       0x40 ./build/Libraries/CMSIS/Device/PY32F0xx/Source/system_py32f0xx.o
- .debug_frame   0x0000055c       0x20 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_udivsi3.o)
+ .debug_frame   0x0000004c       0xd8 ./build/src/main.o
+ .debug_frame   0x00000124      0x1a4 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal.o
+ .debug_frame   0x000002c8      0x12c ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_rcc.o
+ .debug_frame   0x000003f4       0xbc ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_gpio.o
+ .debug_frame   0x000004b0       0xe0 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_cortex.o
+ .debug_frame   0x00000590      0x4d4 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .debug_frame   0x00000a64       0x40 ./build/Libraries/CMSIS/Device/PY32F0xx/Source/system_py32f0xx.o
+ .debug_frame   0x00000aa4       0x20 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_udivsi3.o)
+ .debug_frame   0x00000ac4       0x28 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libc_nano.a(libc_a-memcpy-stub.o)
 
-.debug_info     0x00000000     0x2c6c
- .debug_info    0x00000000      0x650 ./build/src/main.o
- .debug_info    0x00000650      0x847 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal.o
- .debug_info    0x00000e97      0xb2d ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_rcc.o
- .debug_info    0x000019c4      0x5a5 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_gpio.o
- .debug_info    0x00001f69      0x8c9 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_cortex.o
- .debug_info    0x00002832      0x408 ./build/Libraries/CMSIS/Device/PY32F0xx/Source/system_py32f0xx.o
- .debug_info    0x00002c3a       0x32 ./build/Libraries/CMSIS/Device/PY32F0xx/Source/gcc/startup_py32f003.o
+.debug_info     0x00000000     0x5355
+ .debug_info    0x00000000     0x1352 ./build/src/main.o
+ .debug_info    0x00001352      0x847 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal.o
+ .debug_info    0x00001b99      0xb2d ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_rcc.o
+ .debug_info    0x000026c6      0x5a5 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_gpio.o
+ .debug_info    0x00002c6b      0x8c9 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_cortex.o
+ .debug_info    0x00003534     0x19e7 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .debug_info    0x00004f1b      0x408 ./build/Libraries/CMSIS/Device/PY32F0xx/Source/system_py32f0xx.o
+ .debug_info    0x00005323       0x32 ./build/Libraries/CMSIS/Device/PY32F0xx/Source/gcc/startup_py32f003.o
 
-.debug_abbrev   0x00000000      0xd5b
- .debug_abbrev  0x00000000      0x1ef ./build/src/main.o
- .debug_abbrev  0x000001ef      0x31c ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal.o
- .debug_abbrev  0x0000050b      0x2a5 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_rcc.o
- .debug_abbrev  0x000007b0      0x1ee ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_gpio.o
- .debug_abbrev  0x0000099e      0x266 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_cortex.o
- .debug_abbrev  0x00000c04      0x133 ./build/Libraries/CMSIS/Device/PY32F0xx/Source/system_py32f0xx.o
- .debug_abbrev  0x00000d37       0x24 ./build/Libraries/CMSIS/Device/PY32F0xx/Source/gcc/startup_py32f003.o
+.debug_abbrev   0x00000000     0x1281
+ .debug_abbrev  0x00000000      0x3b7 ./build/src/main.o
+ .debug_abbrev  0x000003b7      0x31c ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal.o
+ .debug_abbrev  0x000006d3      0x2a5 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_rcc.o
+ .debug_abbrev  0x00000978      0x1ee ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_gpio.o
+ .debug_abbrev  0x00000b66      0x266 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_cortex.o
+ .debug_abbrev  0x00000dcc      0x35e ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .debug_abbrev  0x0000112a      0x133 ./build/Libraries/CMSIS/Device/PY32F0xx/Source/system_py32f0xx.o
+ .debug_abbrev  0x0000125d       0x24 ./build/Libraries/CMSIS/Device/PY32F0xx/Source/gcc/startup_py32f003.o
 
-.debug_aranges  0x00000000      0x290
- .debug_aranges
-                0x00000000       0x30 ./build/src/main.o
- .debug_aranges
-                0x00000030       0xc8 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal.o
- .debug_aranges
-                0x000000f8       0x78 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_rcc.o
- .debug_aranges
-                0x00000170       0x58 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_gpio.o
- .debug_aranges
-                0x000001c8       0x78 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_cortex.o
- .debug_aranges
-                0x00000240       0x28 ./build/Libraries/CMSIS/Device/PY32F0xx/Source/system_py32f0xx.o
- .debug_aranges
-                0x00000268       0x28 ./build/Libraries/CMSIS/Device/PY32F0xx/Source/gcc/startup_py32f003.o
+.debug_loc      0x00000000     0x291a
+ .debug_loc     0x00000000      0x1d6 ./build/src/main.o
+ .debug_loc     0x000001d6      0x1b6 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal.o
+ .debug_loc     0x0000038c      0x5b2 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_rcc.o
+ .debug_loc     0x0000093e      0x3b0 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_gpio.o
+ .debug_loc     0x00000cee      0x501 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_cortex.o
+ .debug_loc     0x000011ef     0x1692 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .debug_loc     0x00002881       0x99 ./build/Libraries/CMSIS/Device/PY32F0xx/Source/system_py32f0xx.o
 
-.debug_ranges   0x00000000      0x318
- .debug_ranges  0x00000000       0x48 ./build/src/main.o
- .debug_ranges  0x00000048       0xb8 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal.o
- .debug_ranges  0x00000100       0xb0 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_rcc.o
- .debug_ranges  0x000001b0       0x48 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_gpio.o
- .debug_ranges  0x000001f8       0xd0 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_cortex.o
- .debug_ranges  0x000002c8       0x30 ./build/Libraries/CMSIS/Device/PY32F0xx/Source/system_py32f0xx.o
- .debug_ranges  0x000002f8       0x20 ./build/Libraries/CMSIS/Device/PY32F0xx/Source/gcc/startup_py32f003.o
+.debug_aranges  0x00000000      0x468
+ .debug_aranges
+                0x00000000       0x58 ./build/src/main.o
+ .debug_aranges
+                0x00000058       0xc8 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal.o
+ .debug_aranges
+                0x00000120       0x78 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_rcc.o
+ .debug_aranges
+                0x00000198       0x58 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_gpio.o
+ .debug_aranges
+                0x000001f0       0x78 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_cortex.o
+ .debug_aranges
+                0x00000268      0x1b0 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .debug_aranges
+                0x00000418       0x28 ./build/Libraries/CMSIS/Device/PY32F0xx/Source/system_py32f0xx.o
+ .debug_aranges
+                0x00000440       0x28 ./build/Libraries/CMSIS/Device/PY32F0xx/Source/gcc/startup_py32f003.o
 
-.debug_line     0x00000000     0x276d
- .debug_line    0x00000000      0x365 ./build/src/main.o
- .debug_line    0x00000365      0x6a0 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal.o
- .debug_line    0x00000a05      0xc15 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_rcc.o
- .debug_line    0x0000161a      0x75a ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_gpio.o
- .debug_line    0x00001d74      0x60e ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_cortex.o
- .debug_line    0x00002382      0x34c ./build/Libraries/CMSIS/Device/PY32F0xx/Source/system_py32f0xx.o
- .debug_line    0x000026ce       0x9f ./build/Libraries/CMSIS/Device/PY32F0xx/Source/gcc/startup_py32f003.o
+.debug_ranges   0x00000000      0x620
+ .debug_ranges  0x00000000      0x148 ./build/src/main.o
+ .debug_ranges  0x00000148       0xb8 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal.o
+ .debug_ranges  0x00000200       0xb0 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_rcc.o
+ .debug_ranges  0x000002b0       0x48 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_gpio.o
+ .debug_ranges  0x000002f8       0xd0 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_cortex.o
+ .debug_ranges  0x000003c8      0x208 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .debug_ranges  0x000005d0       0x30 ./build/Libraries/CMSIS/Device/PY32F0xx/Source/system_py32f0xx.o
+ .debug_ranges  0x00000600       0x20 ./build/Libraries/CMSIS/Device/PY32F0xx/Source/gcc/startup_py32f003.o
 
-.debug_str      0x00000000      0xe5e
- .debug_str     0x00000000      0xe5e ./build/src/main.o
-                                0x467 (size before relaxing)
- .debug_str     0x00000e5e      0x695 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal.o
- .debug_str     0x00000e5e      0x62e ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_rcc.o
- .debug_str     0x00000e5e      0x3b7 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_gpio.o
- .debug_str     0x00000e5e      0x5cf ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_cortex.o
- .debug_str     0x00000e5e      0x303 ./build/Libraries/CMSIS/Device/PY32F0xx/Source/system_py32f0xx.o
- .debug_str     0x00000e5e       0xaa ./build/Libraries/CMSIS/Device/PY32F0xx/Source/gcc/startup_py32f003.o
+.debug_line     0x00000000     0x46c7
+ .debug_line    0x00000000      0x7c8 ./build/src/main.o
+ .debug_line    0x000007c8      0x6ac ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal.o
+ .debug_line    0x00000e74      0xc1d ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_rcc.o
+ .debug_line    0x00001a91      0x762 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_gpio.o
+ .debug_line    0x000021f3      0x616 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_cortex.o
+ .debug_line    0x00002809     0x1acb ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .debug_line    0x000042d4      0x354 ./build/Libraries/CMSIS/Device/PY32F0xx/Source/system_py32f0xx.o
+ .debug_line    0x00004628       0x9f ./build/Libraries/CMSIS/Device/PY32F0xx/Source/gcc/startup_py32f003.o
+
+.debug_str      0x00000000     0x1890
+ .debug_str     0x00000000     0x1890 ./build/src/main.o
+                                0x999 (size before relaxing)
+ .debug_str     0x00001890      0x699 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal.o
+ .debug_str     0x00001890      0x632 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_rcc.o
+ .debug_str     0x00001890      0x3bb ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_gpio.o
+ .debug_str     0x00001890      0x5d3 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_cortex.o
+ .debug_str     0x00001890      0xc1b ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
+ .debug_str     0x00001890      0x307 ./build/Libraries/CMSIS/Device/PY32F0xx/Source/system_py32f0xx.o
+ .debug_str     0x00001890       0xae ./build/Libraries/CMSIS/Device/PY32F0xx/Source/gcc/startup_py32f003.o
 
 .comment        0x00000000       0x45
  .comment       0x00000000       0x45 ./build/src/main.o
@@ -873,18 +1222,15 @@ LOAD C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib
  .comment       0x00000045       0x46 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_rcc.o
  .comment       0x00000045       0x46 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_gpio.o
  .comment       0x00000045       0x46 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_cortex.o
+ .comment       0x00000045       0x46 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_uart.o
  .comment       0x00000045       0x46 ./build/Libraries/CMSIS/Device/PY32F0xx/Source/system_py32f0xx.o
 
-.debug_loc      0x00000000     0x10b2
- .debug_loc     0x00000000      0x1b6 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal.o
- .debug_loc     0x000001b6      0x5b2 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_rcc.o
- .debug_loc     0x00000768      0x3b0 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_gpio.o
- .debug_loc     0x00000b18      0x501 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_cortex.o
- .debug_loc     0x00001019       0x99 ./build/Libraries/CMSIS/Device/PY32F0xx/Source/system_py32f0xx.o
-
 .debug_line_str
-                0x00000000       0xc9
+                0x00000000      0x1b0
  .debug_line_str
-                0x00000000       0xc9 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_udivsi3.o)
+                0x00000000      0x1b0 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_udivsi3.o)
+                                 0xc9 (size before relaxing)
  .debug_line_str
-                0x000000c9       0xc9 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_dvmd_tls.o)
+                0x000001b0       0xc9 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_dvmd_tls.o)
+ .debug_line_str
+                0x000001b0       0xe7 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libc_nano.a(libc_a-strlen.o)

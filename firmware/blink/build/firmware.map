@@ -804,14 +804,14 @@ LOAD C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib
  .debug_frame   0x0000051c       0x40 ./build/Libraries/CMSIS/Device/PY32F0xx/Source/system_py32f0xx.o
  .debug_frame   0x0000055c       0x20 C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v6-m/nofp\libgcc.a(_udivsi3.o)
 
-.debug_info     0x00000000     0x2c6c
- .debug_info    0x00000000      0x650 ./build/src/main.o
- .debug_info    0x00000650      0x847 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal.o
- .debug_info    0x00000e97      0xb2d ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_rcc.o
- .debug_info    0x000019c4      0x5a5 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_gpio.o
- .debug_info    0x00001f69      0x8c9 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_cortex.o
- .debug_info    0x00002832      0x408 ./build/Libraries/CMSIS/Device/PY32F0xx/Source/system_py32f0xx.o
- .debug_info    0x00002c3a       0x32 ./build/Libraries/CMSIS/Device/PY32F0xx/Source/gcc/startup_py32f003.o
+.debug_info     0x00000000     0x2c6d
+ .debug_info    0x00000000      0x651 ./build/src/main.o
+ .debug_info    0x00000651      0x847 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal.o
+ .debug_info    0x00000e98      0xb2d ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_rcc.o
+ .debug_info    0x000019c5      0x5a5 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_gpio.o
+ .debug_info    0x00001f6a      0x8c9 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_cortex.o
+ .debug_info    0x00002833      0x408 ./build/Libraries/CMSIS/Device/PY32F0xx/Source/system_py32f0xx.o
+ .debug_info    0x00002c3b       0x32 ./build/Libraries/CMSIS/Device/PY32F0xx/Source/gcc/startup_py32f003.o
 
 .debug_abbrev   0x00000000      0xd5b
  .debug_abbrev  0x00000000      0x1ef ./build/src/main.o
@@ -847,24 +847,24 @@ LOAD C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/../lib
  .debug_ranges  0x000002c8       0x30 ./build/Libraries/CMSIS/Device/PY32F0xx/Source/system_py32f0xx.o
  .debug_ranges  0x000002f8       0x20 ./build/Libraries/CMSIS/Device/PY32F0xx/Source/gcc/startup_py32f003.o
 
-.debug_line     0x00000000     0x25a6
- .debug_line    0x00000000      0x31f ./build/src/main.o
- .debug_line    0x0000031f      0x637 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal.o
- .debug_line    0x00000956      0xbcf ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_rcc.o
- .debug_line    0x00001525      0x714 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_gpio.o
- .debug_line    0x00001c39      0x5c8 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_cortex.o
- .debug_line    0x00002201      0x306 ./build/Libraries/CMSIS/Device/PY32F0xx/Source/system_py32f0xx.o
- .debug_line    0x00002507       0x9f ./build/Libraries/CMSIS/Device/PY32F0xx/Source/gcc/startup_py32f003.o
+.debug_line     0x00000000     0x2760
+ .debug_line    0x00000000      0x363 ./build/src/main.o
+ .debug_line    0x00000363      0x69d ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal.o
+ .debug_line    0x00000a00      0xc13 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_rcc.o
+ .debug_line    0x00001613      0x758 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_gpio.o
+ .debug_line    0x00001d6b      0x60c ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_cortex.o
+ .debug_line    0x00002377      0x34a ./build/Libraries/CMSIS/Device/PY32F0xx/Source/system_py32f0xx.o
+ .debug_line    0x000026c1       0x9f ./build/Libraries/CMSIS/Device/PY32F0xx/Source/gcc/startup_py32f003.o
 
-.debug_str      0x00000000      0xe6b
- .debug_str     0x00000000      0xe6b ./build/src/main.o
-                                0x444 (size before relaxing)
- .debug_str     0x00000e6b      0x672 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal.o
- .debug_str     0x00000e6b      0x60b ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_rcc.o
- .debug_str     0x00000e6b      0x394 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_gpio.o
- .debug_str     0x00000e6b      0x5ac ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_cortex.o
- .debug_str     0x00000e6b      0x2e0 ./build/Libraries/CMSIS/Device/PY32F0xx/Source/system_py32f0xx.o
- .debug_str     0x00000e6b       0x8a ./build/Libraries/CMSIS/Device/PY32F0xx/Source/gcc/startup_py32f003.o
+.debug_str      0x00000000      0xe8d
+ .debug_str     0x00000000      0xe8d ./build/src/main.o
+                                0x466 (size before relaxing)
+ .debug_str     0x00000e8d      0x694 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal.o
+ .debug_str     0x00000e8d      0x62d ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_rcc.o
+ .debug_str     0x00000e8d      0x3b6 ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_gpio.o
+ .debug_str     0x00000e8d      0x5ce ./build/Libraries/PY32F0xx_HAL_Driver/Src/py32f0xx_hal_cortex.o
+ .debug_str     0x00000e8d      0x302 ./build/Libraries/CMSIS/Device/PY32F0xx/Source/system_py32f0xx.o
+ .debug_str     0x00000e8d       0x8a ./build/Libraries/CMSIS/Device/PY32F0xx/Source/gcc/startup_py32f003.o
 
 .comment        0x00000000       0x45
  .comment       0x00000000       0x45 ./build/src/main.o

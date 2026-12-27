@@ -15,7 +15,7 @@ int main(void)
     APP_SystemClockConfig(); // Configurar el reloj del sistema
     MX_UART1_Init();         // Inicializar el UART1
 
-    char *mensaje = "ola cara de bola!\r\n";
+    char *mensaje = "Hola mundo\r\n";
 
     while (1)
     {

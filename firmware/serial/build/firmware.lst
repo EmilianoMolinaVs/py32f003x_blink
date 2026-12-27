@@ -257,10 +257,10 @@ Disassembly of section .text:
  80002b2:	4798      	blx	r3
  80002b4:	3601      	adds	r6, #1
  80002b6:	e7f2      	b.n	800029e <__libc_init_array+0x1e>
- 80002b8:	08000e08 	.word	0x08000e08
- 80002bc:	08000e08 	.word	0x08000e08
- 80002c0:	08000e0c 	.word	0x08000e0c
- 80002c4:	08000e08 	.word	0x08000e08
+ 80002b8:	08000e04 	.word	0x08000e04
+ 80002bc:	08000e04 	.word	0x08000e04
+ 80002c0:	08000e08 	.word	0x08000e08
+ 80002c4:	08000e04 	.word	0x08000e04
 
 080002c8 <MX_UART1_Init>:
 
@@ -447,7 +447,7 @@ void APP_SystemClockConfig(void)
  8000396:	f7ff ff97 	bl	80002c8 <MX_UART1_Init>
         HAL_UART_Transmit(&huart1, (uint8_t *)mensaje, strlen(mensaje), HAL_MAX_DELAY);
  800039a:	2301      	movs	r3, #1
- 800039c:	2213      	movs	r2, #19
+ 800039c:	220c      	movs	r2, #12
  800039e:	4905      	ldr	r1, [pc, #20]	@ (80003b4 <main+0x28>)
  80003a0:	425b      	negs	r3, r3
  80003a2:	4805      	ldr	r0, [pc, #20]	@ (80003b8 <main+0x2c>)
@@ -1051,7 +1051,7 @@ uint32_t HAL_RCC_GetSysClockFreq(void)
  80006f4:	fffeffff 	.word	0xfffeffff
  80006f8:	fffbffff 	.word	0xfffbffff
  80006fc:	ffffc7ff 	.word	0xffffc7ff
- 8000700:	08000dc8 	.word	0x08000dc8
+ 8000700:	08000dc4 	.word	0x08000dc4
  8000704:	200000c8 	.word	0x200000c8
  8000708:	200000c4 	.word	0x200000c4
  800070c:	fffffeff 	.word	0xfffffeff
@@ -1230,7 +1230,7 @@ uint32_t HAL_RCC_GetSysClockFreq(void)
  800082e:	46c0      	nop			@ (mov r8, r8)
  8000830:	40022000 	.word	0x40022000
  8000834:	40021000 	.word	0x40021000
- 8000838:	08000dc8 	.word	0x08000dc8
+ 8000838:	08000dc4 	.word	0x08000dc4
  800083c:	200000c8 	.word	0x200000c8
  8000840:	200000c4 	.word	0x200000c4
  8000844:	00001388 	.word	0x00001388
@@ -1262,7 +1262,7 @@ uint32_t HAL_RCC_GetPCLK1Freq(void)
  8000868:	4770      	bx	lr
  800086a:	46c0      	nop			@ (mov r8, r8)
  800086c:	40021000 	.word	0x40021000
- 8000870:	08000da8 	.word	0x08000da8
+ 8000870:	08000da4 	.word	0x08000da4
  8000874:	200000c8 	.word	0x200000c8
 
 08000878 <HAL_GPIO_Init>:
@@ -2240,7 +2240,7 @@ LoopForever:
   ldr r1, =_edata
  8000d54:	200000cc 	.word	0x200000cc
   ldr r2, =_sidata
- 8000d58:	08000e10 	.word	0x08000e10
+ 8000d58:	08000e0c 	.word	0x08000e0c
   ldr r2, =_sbss
  8000d5c:	200000cc 	.word	0x200000cc
   ldr r4, =_ebss
